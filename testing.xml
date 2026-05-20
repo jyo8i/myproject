@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BankSystem">
+  <test thread-count="5" name="CurrentAccount">
+    <classes>
+      <class name="Testng.TestNG.CurrentAcTestcase2"/> 
+    </classes>
+  </test>
+  <test thread-count="5" name="Mycurrentaccount">
+    <classes>
+    <class name="Testng.TestNG.CurrentAcTestClass1"/>
+    </classes>
+  </test>
+  
+   <!-- CurrentAccount -->
+</suite> <!-- BankSystem -->

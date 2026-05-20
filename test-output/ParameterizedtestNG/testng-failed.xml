@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ParameterizedtestNG]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="TestNGParameter(failed)">
+    <parameter name="password" value="Munu@321"/>
+    <parameter name="emailid" value="jyotihota220"/>
+    <parameter name="url" value="https://www.rediff.com/"/>
+    <classes>
+      <class name="ParameterizedTestng.ParamerizedtestNGXML">
+        <methods>
+          <include name="Rediff" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- ParameterizedTestng.ParamerizedtestNGXML -->
+    </classes>
+  </test> <!-- TestNGParameter(failed) -->
+</suite> <!-- Failed suite [ParameterizedtestNG] -->

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParameterizedtestNG">
+  <test thread-count="5" name="TestNGParameter">
+  <!-- <parameter name="Broswer" value="Chrome"></parameter> -->
+  <parameter name="url" value="https://www.rediff.com/"></parameter>
+  <parameter name="emailid" value="jyotihota220"></parameter>
+  <parameter name="password" value="Munu@321"></parameter>
+    <classes>
+      <class name="ParameterizedTestng.ParamerizedtestNGXML"/>
+    </classes>
+  </test> <!-- TestNGParameter -->
+</suite> <!-- ParameterizedtestNG -->
